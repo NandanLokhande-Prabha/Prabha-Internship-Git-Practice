@@ -1,3 +1,5 @@
 Name: Nandan Lokhande
 Course: B.Tech Artificial Intelligence and Data Science
 College: CSMSS College of Engineering
+Skills: Python, Java, SQL
+Interests: Artificial Intelligence and Data Analytics
